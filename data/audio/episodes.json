@@ -1,15 +1,5 @@
 [
   {
-    "guid": "2026-10-29",
-    "url": "https://github.com/minsung1013/pharma_news",
-    "title": "흑염소 바이오 뉴스 — 2026-10-29",
-    "file": "2026-10-29.mp3",
-    "bytes": 24797469,
-    "duration_sec": 4132.872,
-    "pubDate": "Thu, 29 Oct 2026 06:00:00 +0000",
-    "summary": "오늘 선별 뉴스 98건 (국내 70 · 해외 28)."
-  },
-  {
     "guid": "2026-10-30",
     "url": "https://github.com/minsung1013/pharma_news",
     "title": "흑염소 바이오 뉴스 — 2026-10-30",
@@ -308,5 +298,15 @@
     "duration_sec": 2710.328,
     "pubDate": "Sat, 28 Nov 2026 06:00:00 +0000",
     "summary": "오늘 선별 뉴스 56건 (국내 50 · 해외 6)."
+  },
+  {
+    "guid": "2026-11-29",
+    "url": "https://github.com/minsung1013/pharma_news",
+    "title": "흑염소 바이오 뉴스 — 2026-11-29",
+    "file": "2026-11-29.mp3",
+    "bytes": 3713852,
+    "duration_sec": 618.888,
+    "pubDate": "Sun, 29 Nov 2026 06:00:00 +0000",
+    "summary": "오늘 선별 뉴스 15건 (국내 5 · 해외 10)."
   }
 ]
