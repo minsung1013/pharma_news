@@ -21,7 +21,7 @@
       <title>흑염소 바이오 뉴스</title>
       <link>https://github.com/minsung1013/pharma_news</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 00:55:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:27:22 +0000</lastBuildDate>
     <item>
       <title>흑염소 바이오 뉴스 — 2026-11-25</title>
       <guid isPermaLink="false">2026-11-25</guid>
@@ -87,6 +87,17 @@
       <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
       <itunes:explicit>false</itunes:explicit>
       <description>오늘 선별 뉴스 157건 (국내 109 · 해외 48).</description>
+    </item>
+    <item>
+      <title>흑염소 바이오 뉴스 — 2026-12-08</title>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <link>https://github.com/minsung1013/pharma_news</link>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/minsung1013/pharma_news/releases/download/audio/2026-12-08.mp3" length="23151116" type="audio/mpeg"/>
+      <itunes:duration>1:04:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
+      <itunes:explicit>false</itunes:explicit>
+      <description>오늘 선별 뉴스 90건 (국내 65 · 해외 25).</description>
     </item>
     <item>
       <title>흑염소 바이오 뉴스 — 2026-12-01</title>
@@ -166,17 +177,6 @@
       <description>오늘 선별 뉴스 20건 (국내 8 · 해외 12).</description>
     </item>
     <item>
-      <title>흑염소 바이오 뉴스 — 2026-11-08</title>
-      <guid isPermaLink="false">2026-11-08</guid>
-      <link>https://github.com/minsung1013/pharma_news</link>
-      <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/minsung1013/pharma_news/releases/download/audio/2026-11-08.mp3" length="4489581" type="audio/mpeg"/>
-      <itunes:duration>12:28</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
-      <itunes:explicit>false</itunes:explicit>
-      <description>오늘 선별 뉴스 18건 (국내 7 · 해외 11).</description>
-    </item>
-    <item>
       <title>흑염소 바이오 뉴스 — 2026-12-06</title>
       <guid isPermaLink="false">2026-12-06</guid>
       <link>https://github.com/minsung1013/pharma_news</link>
@@ -219,17 +219,6 @@
       <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
       <itunes:explicit>false</itunes:explicit>
       <description>오늘 선별 뉴스 87건 (국내 55 · 해외 32).</description>
-    </item>
-    <item>
-      <title>흑염소 바이오 뉴스 — 2026-11-07</title>
-      <guid isPermaLink="false">2026-11-07</guid>
-      <link>https://github.com/minsung1013/pharma_news</link>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/minsung1013/pharma_news/releases/download/audio/2026-11-07.mp3" length="23157309" type="audio/mpeg"/>
-      <itunes:duration>1:04:19</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
-      <itunes:explicit>false</itunes:explicit>
-      <description>오늘 선별 뉴스 89건 (국내 64 · 해외 25).</description>
     </item>
     <item>
       <title>흑염소 바이오 뉴스 — 2026-12-05</title>
