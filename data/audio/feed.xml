@@ -21,7 +21,7 @@
       <title>흑염소 바이오 뉴스</title>
       <link>https://github.com/minsung1013/pharma_news</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 00:22:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:02:27 +0000</lastBuildDate>
     <item>
       <title>흑염소 바이오 뉴스 — 2026-12-30</title>
       <guid isPermaLink="false">2026-12-30</guid>
@@ -109,17 +109,6 @@
       <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
       <itunes:explicit>false</itunes:explicit>
       <description>오늘 선별 뉴스 90건 (국내 65 · 해외 25).</description>
-    </item>
-    <item>
-      <title>흑염소 바이오 뉴스 — 2026-12-01</title>
-      <guid isPermaLink="false">2026-12-01</guid>
-      <link>https://github.com/minsung1013/pharma_news</link>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/minsung1013/pharma_news/releases/download/audio/2026-12-01.mp3" length="33983228" type="audio/mpeg"/>
-      <itunes:duration>1:34:23</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
-      <itunes:explicit>false</itunes:explicit>
-      <description>오늘 선별 뉴스 133건 (국내 96 · 해외 37).</description>
     </item>
     <item>
       <title>흑염소 바이오 뉴스 — 2026-12-31</title>
@@ -340,6 +329,17 @@
       <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
       <itunes:explicit>false</itunes:explicit>
       <description>오늘 선별 뉴스 90건 (국내 58 · 해외 32).</description>
+    </item>
+    <item>
+      <title>흑염소 바이오 뉴스 — 2027-01-01</title>
+      <guid isPermaLink="false">2027-01-01</guid>
+      <link>https://github.com/minsung1013/pharma_news</link>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/minsung1013/pharma_news/releases/download/audio/2027-01-01.mp3" length="14837132" type="audio/mpeg"/>
+      <itunes:duration>41:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/minsung1013/pharma_news/main/data/audio/cover.png"/>
+      <itunes:explicit>false</itunes:explicit>
+      <description>오늘 선별 뉴스 56건 (국내 44 · 해외 12).</description>
     </item>
   </channel>
 </rss>
